@@ -186,6 +186,10 @@ form textarea {
     border: 1px solid #ccc;
     border-radius: 6px;
     font-family: Arial, sans-serif;
+    width: 100%;
+    max-width: 1000px;
+    padding: 12px;
+    margin-bottom: 15px;
 }
 
 form button {
